@@ -1,0 +1,28 @@
+@"
+# Virtual environment
+venv/
+env/
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Data files (too large for git)
+data/raw/*.csv
+data/raw/*.json
+data/processed/*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Outputs (optional — comment out if you want to push plots)
+outputs/*.png
+outputs/*.html
+"@ | Set-Content .gitignore
