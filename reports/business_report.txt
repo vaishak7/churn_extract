@@ -1,0 +1,16 @@
+USER BEHAVIOR ANALYTICS - BUSINESS REPORT
+==================================================
+Total Users        : 200
+Churned Users      : 40 (20.0%)
+Total Revenue      : $15,419.67
+Revenue at Risk    : $133.90
+Critical Risk Users: 36
+Best Channel       : paid_search
+Worst Channel      : direct
+
+TOP RECOMMENDATIONS:
+1. Immediate outreach to Critical Risk users
+2. Reduce free to paid upgrade friction
+3. Reallocate budget to best retention channels
+4. Define 5-session activation threshold in onboarding
+5. Launch RFM-based segmented email campaigns
